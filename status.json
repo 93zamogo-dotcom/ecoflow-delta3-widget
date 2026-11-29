@@ -5,13 +5,13 @@
   "input_w": 0,
   "output_w": 300,
   "solar_w": 0,
-  "ac_out_w": 296,
+  "ac_out_w": 307,
   "ac_in_w": 0,
   "state": "discharging",
   "remain_min": 217,
   "temp_c": 26.0,
   "cycles": 121,
-  "updated_at": 1795982133.7004635,
-  "updated_at_iso": "2026-11-29T19:55:33Z",
+  "updated_at": 1795982185.9892893,
+  "updated_at_iso": "2026-11-29T19:56:25Z",
   "stale": false
 }
