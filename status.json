@@ -1,17 +1,17 @@
 {
   "sn": "D361ZCB49GAP1106",
-  "online": false,
+  "online": true,
   "soc": 99,
-  "input_w": 163,
+  "input_w": 122,
   "output_w": 0,
   "solar_w": 0,
   "ac_out_w": 0,
-  "ac_in_w": 170,
+  "ac_in_w": 129,
   "state": "charging",
-  "remain_min": 5,
+  "remain_min": 4,
   "temp_c": 32.0,
   "cycles": 121,
-  "updated_at": 1796017259.1325953,
-  "updated_at_iso": "2026-11-30T05:40:59Z",
-  "stale": true
+  "updated_at": 1796017281.9292321,
+  "updated_at_iso": "2026-11-30T05:41:21Z",
+  "stale": false
 }
