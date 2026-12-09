@@ -1,6 +1,6 @@
 {
   "sn": "D361ZCB49GAP1106",
-  "online": true,
+  "online": false,
   "soc": 60,
   "input_w": 708,
   "output_w": 0,
@@ -11,7 +11,7 @@
   "remain_min": 64,
   "temp_c": 36.0,
   "cycles": 130,
-  "updated_at": 1796809343.5344214,
-  "updated_at_iso": "2026-12-09T09:42:23Z",
-  "stale": false
+  "updated_at": 1796809400.822596,
+  "updated_at_iso": "2026-12-09T09:43:20Z",
+  "stale": true
 }
