@@ -6,12 +6,12 @@
   "output_w": 0,
   "solar_w": 0,
   "ac_out_w": 0,
-  "ac_in_w": 128,
+  "ac_in_w": 0,
   "state": "discharging",
   "remain_min": 5939,
   "temp_c": 39.0,
   "cycles": 131,
-  "updated_at": 1797168805.6655443,
-  "updated_at_iso": "2026-12-13T13:33:25Z",
+  "updated_at": 1797168866.2332702,
+  "updated_at_iso": "2026-12-13T13:34:26Z",
   "stale": false
 }
