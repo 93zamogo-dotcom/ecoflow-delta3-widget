@@ -2,7 +2,7 @@
   "sn": "D361ZCB49GAP1106",
   "online": true,
   "soc": 74,
-  "input_w": 706,
+  "input_w": 701,
   "output_w": 0,
   "solar_w": 0,
   "ac_out_w": 0,
@@ -11,7 +11,7 @@
   "remain_min": 42,
   "temp_c": 39.0,
   "cycles": 135,
-  "updated_at": 1797419554.0102663,
-  "updated_at_iso": "2026-12-16T11:12:34Z",
+  "updated_at": 1797419604.6763985,
+  "updated_at_iso": "2026-12-16T11:13:24Z",
   "stale": false
 }
