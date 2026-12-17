@@ -9,9 +9,9 @@
   "ac_in_w": 0,
   "state": "discharging",
   "remain_min": 5939,
-  "temp_c": 42.0,
+  "temp_c": 40.0,
   "cycles": 137,
-  "updated_at": 1797466956.3628936,
-  "updated_at_iso": "2026-12-17T00:22:36Z",
+  "updated_at": 1797467013.2023194,
+  "updated_at_iso": "2026-12-17T00:23:33Z",
   "stale": false
 }
