@@ -3,7 +3,7 @@
   "online": true,
   "soc": 71,
   "input_w": 0,
-  "output_w": 365,
+  "output_w": 369,
   "solar_w": 0,
   "ac_out_w": 367,
   "ac_in_w": 0,
@@ -11,7 +11,7 @@
   "remain_min": 151,
   "temp_c": 26.0,
   "cycles": 141,
-  "updated_at": 1798466308.5958366,
-  "updated_at_iso": "2026-12-28T13:58:28Z",
+  "updated_at": 1798466368.6738253,
+  "updated_at_iso": "2026-12-28T13:59:28Z",
   "stale": false
 }
