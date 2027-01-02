@@ -8,10 +8,10 @@
   "ac_out_w": 0,
   "ac_in_w": 0,
   "state": "discharging",
-  "remain_min": 5939,
+  "remain_min": 94,
   "temp_c": 34.0,
   "cycles": 146,
-  "updated_at": 1798904732.276327,
-  "updated_at_iso": "2027-01-02T15:45:32Z",
+  "updated_at": 1798904780.3835099,
+  "updated_at_iso": "2027-01-02T15:46:20Z",
   "stale": false
 }
